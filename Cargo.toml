@@ -1,0 +1,20 @@
+[package]
+name = "trmnl-api"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.85"
+description = "Unofficial Rust types for the TRMNL Device API"
+license = "MIT"
+repository = "https://github.com/kpouer/trmnl-api"
+readme = "README.md"
+keywords = ["trmnl", "e-ink", "epaper", "api"]
+categories = ["api-bindings"]
+include = [
+    "/src/**/*.rs",
+    "/README.md",
+    "/LICENSE"
+]
+
+[dependencies]
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
