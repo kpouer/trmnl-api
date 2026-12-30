@@ -65,6 +65,8 @@ pub struct SetupResponse {
     pub image_url: Option<String>,
     /// Message to show to the user, e.g. registration instructions.
     pub message: Option<String>,
+    /// true when the device is linked to an account. The firmware then skips the setup screen.
+    pub is_paired: bool,
     /// Raw JSON for debugging / unknown fields.
     #[serde(flatten)]
     pub extra: serde_json::Map<String, serde_json::Value>,
