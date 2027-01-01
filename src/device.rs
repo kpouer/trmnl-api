@@ -1,6 +1,7 @@
 use serde::{Deserialize, Serialize};
 
 pub mod headers;
+pub mod paths;
 
 /// Response from `GET /api/display`.
 #[derive(Debug, Clone, Deserialize, Serialize)]
